@@ -1,6 +1,3 @@
-# Incident-Response-Simulation
-Here is the full raw Markdown code. You can copy and paste this directly into your `README.md` file.
-
 ````markdown
 # Incident Response Simulation Project
 
